@@ -1,0 +1,5 @@
+I'm gradually getting the hang of Git
+This text was added originally while in the feature branch
+This text was added by master
+it is just test, in test_two
+Added a line by test_three
